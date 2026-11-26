@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.8;
+}
+
+header {
+    background: #12344d;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+nav {
+    background: #e8b65b;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #102c43;
+    font-weight: bold;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+    background: linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600")
+    center/cover;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+article {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+article h1 {
+    color: #12344d;
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+article h2 {
+    color: #bd8427;
+    margin: 25px 0 10px;
+}
+
+article p {
+    margin: 15px 0;
+}
+
+.category {
+    color: #bd8427;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.date {
+    color: #888;
+    font-size: 14px;
+}
+
+.blog-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.tip {
+    background: #fff4dc;
+    border-left: 5px solid #e8b65b;
+    padding: 18px;
+    margin-top: 25px;
+    border-radius: 5px;
+}
+
+.conclusion {
+    background: #12344d;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.conclusion h1 {
+    color: #e8b65b;
+    margin-bottom: 20px;
+}
+
+.conclusion p {
+    max-width: 700px;
+    margin: auto;
+}
+
+.conclusion h2 {
+    margin-top: 25px;
+}
+
+footer {
+    background: #081c2c;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media (max-width: 650px) {
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    article {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+
+    article h1 {
+        font-size: 25px;
+    }
+}
